@@ -1,6 +1,6 @@
 # Less Formatting, Same Information
 
-COMP580 final project by Yifei Wang (solo, NetID **yw251**): test whether
+COMP580 final project by Yifei Wang (NetID **yw251**) and Rixin Liu (NetID **rl165**): test whether
 lossless compact JSON tool results reduce agent input tokens while preserving
 correctness on five course tasks.
 
@@ -68,10 +68,9 @@ Reference checkouts, copied platform source and historical personal chat handoff
 files are excluded from the submission. Public task fixtures retain their
 upstream MIT notice.
 
-The assignment requests only the report PDF on Canvas. A separate source ZIP
-with code, Makefile, instructions and the plot generator is the specified
-fallback because the current GitHub CLI/browser session cannot create a PR.
-SSH can publish the code repository; a push is not represented as a PR.
-[Download this repository as ZIP](https://github.com/a-little-hoof/580-final/archive/refs/heads/main.zip).
-The local packaged ZIP also includes a per-file SHA-256 manifest. Creating these
-artifacts does not submit the report to Canvas.
+## Submission
+
+The final report PDF is submitted on Canvas. This repository contains the full
+implementation, tests, `Makefile`, reproduction instructions, and figure
+generation script
+([Download this repository as ZIP](https://github.com/a-little-hoof/580-final/archive/refs/heads/main.zip)).
